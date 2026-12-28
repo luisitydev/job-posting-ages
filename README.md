@@ -59,7 +59,7 @@ Do not read this as a ranking of the systems. Lever and Personio give the date w
 
 ## Getting the jobs themselves
 
-I read the pages with a tool of mine, [Career Page Jobs Scraper](https://apify.com/luisity/company-jobs-monitor). It is paid, $2 per 1,000 jobs. You type a job title and get the matching jobs from these companies as a spreadsheet, and it can send you only the new ones each day. For one or two companies the script here is enough.
+I read the pages with a tool of mine, now called [Career Site Jobs](https://apify.com/luisity/company-jobs-monitor). It is paid, $2 per 1,000 jobs. You type a job title and get the matching jobs as a spreadsheet, from these companies and about 6,000 more, and it can send you only the new ones each day. For one or two companies the script here is enough.
 
 Found a mistake, or want a company added? Open an issue.
 
